@@ -1,0 +1,16 @@
+{
+  "name": "ai-marriage-system",
+  "version": "1.0.0",
+  "description": "带登录、用户画像、AI匹配和风险检测的婚恋系统原型",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "matchmaking",
+    "marriage"
+  ],
+  "author": "",
+  "license": "MIT"
+}

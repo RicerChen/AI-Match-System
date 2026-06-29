@@ -1,0 +1,310 @@
+{
+  "users": [
+    {
+      "id": "demo-user",
+      "name": "演示用户",
+      "email": "demo@love.ai",
+      "salt": "7f5d0d62c8de1e03d155c2e29f1024a5",
+      "passwordHash": "ec17ef67022f4c170d93c54281d9305b720d10efb36246e7d855563f9afebe51359edf086587096456deda931c913f21cbbacfa7816e788ce42d157625c8f316",
+      "profile": {
+        "realName": "林若",
+        "age": 29,
+        "gender": "女",
+        "occupation": "产品经理",
+        "signature": "希望遇到能认真沟通、一起规划未来的人。",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
+        "lifePhotos": [
+          "https://images.unsplash.com/photo-1499696010180-025ef6e1a8f9?auto=format&fit=crop&w=500&q=80",
+          "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=500&q=80"
+        ],
+        "city": "上海",
+        "ageRange": "28-36",
+        "goal": "以结婚为目标",
+        "priorities": "INFJ、安全型、以结婚为目标、产品经理、安静稳定、规律作息",
+        "tags": [
+          "INFJ",
+          "安全型",
+          "以结婚为目标",
+          "产品经理",
+          "安静稳定",
+          "规律作息"
+        ],
+        "assessment": {
+          "completed": 60,
+          "total": 60,
+          "mbti": "INFJ",
+          "bigFive": {
+            "openness": 78,
+            "conscientiousness": 82,
+            "extraversion": 58,
+            "agreeableness": 82,
+            "neuroticism": 32
+          },
+          "attachment": "安全型",
+          "loveView": "以结婚为目标",
+          "report": "你当前的关系目标是以结婚为目标，画像标签集中在INFJ、安全型、以结婚为目标、产品经理、安静稳定、规律作息。建议优先匹配价值观清晰、沟通节奏稳定，并愿意逐步建立信任的人。"
+        },
+        "membership": "免费版",
+        "privacyMode": true
+      },
+      "createdAt": "2026-06-09T00:00:00.000Z",
+      "settings": {
+        "privacyMode": true,
+        "profileVisible": true,
+        "messagePermission": "matched",
+        "readReceipts": true,
+        "securityAlerts": true,
+        "emailNotifications": true,
+        "pushNotifications": false,
+        "twoFactor": false
+      }
+    }
+  ],
+  "sessions": {
+    "aeef0829ac85be67a2dba553b26df9b3cf4db2c68fcaeaf049ac03df8ea7f00d": {
+      "userId": "demo-user",
+      "expiresAt": 1781623426180
+    },
+    "cd4b4afc4ff30e9364c685dd7becff0976f76dcbf33ba0a2f59f41e798357917": {
+      "userId": "demo-user",
+      "expiresAt": 1782212370550
+    },
+    "0cc8ca8e8157e374de50f80bdb7ac13383cf562224fe06117cd38665e1dbae50": {
+      "userId": "demo-user",
+      "expiresAt": 1782566482424
+    },
+    "072ca8059343817c748be5447bf923511960bff4accfa97c7068dcc5aef54ec2": {
+      "userId": "demo-user",
+      "expiresAt": 1782765832935
+    },
+    "fddfd3bab67fd0c6b630270758b14d8669b50c5967d4b3bb733038dbf4cf53bc": {
+      "userId": "demo-user",
+      "expiresAt": 1782766018014
+    },
+    "2e97c8f5b97c9b99e4247aa2c6bfd8b4ab9811030959650711363ff7f9a9497b": {
+      "userId": "demo-user",
+      "expiresAt": 1783092636909
+    },
+    "a19e3cb131386b25893ad2e96f4887ebeff5096ef1cf8cfc512b53df8ad49e85": {
+      "userId": "demo-user",
+      "expiresAt": 1783349629925
+    }
+  },
+  "conversations": [
+    {
+      "id": "c3a23fa0-9e07-4394-9fe7-d6d58e399b74",
+      "userId": "demo-user",
+      "candidateId": "shen-lingyi",
+      "createdAt": "2026-06-16T10:59:57.862Z",
+      "updatedAt": "2026-06-26T11:10:13.276Z",
+      "messages": [
+        {
+          "id": "5bc8bdee-4590-4fcb-a668-f90eca321997",
+          "role": "candidate",
+          "text": "你好，我是沈令仪。看到我们在跑步、理财上挺有共同点，很高兴认识你。",
+          "createdAt": "2026-06-16T10:59:57.862Z"
+        },
+        {
+          "id": "b8a50ae4-ad26-41d2-9cbe-085ec4c278fa",
+          "role": "user",
+          "text": "我们可以先聊聊长期关系和见面节奏吗？",
+          "createdAt": "2026-06-16T11:00:23.040Z"
+        },
+        {
+          "id": "9efc6ea6-dfe7-474e-9a57-dec66dccd32a",
+          "role": "candidate",
+          "text": "可以呀，我更喜欢节奏轻松一点的安排。我们可以先选一个公共场所，聊聊长期主义和彼此的生活节奏。",
+          "createdAt": "2026-06-16T11:00:23.640Z"
+        },
+        {
+          "id": "1abce641-6efa-444d-a3f0-6752bb4b5243",
+          "role": "user",
+          "text": "看到你也喜欢手冲咖啡，最近在喝什么豆子？",
+          "createdAt": "2026-06-26T11:10:04.510Z"
+        },
+        {
+          "id": "dfd0db38-39f0-462a-bd17-65a0481ae49b",
+          "role": "candidate",
+          "text": "可以呀，我更喜欢节奏轻松一点的安排。我们可以先选一个公共场所，聊聊长期主义和彼此的生活节奏。",
+          "createdAt": "2026-06-26T11:10:05.111Z"
+        },
+        {
+          "id": "78c9b9ec-d6c7-4eb6-94cd-e5bf043307a1",
+          "role": "user",
+          "text": "周末一般怎么安排？我在找一起逛展览的搭子～",
+          "createdAt": "2026-06-26T11:10:08.893Z"
+        },
+        {
+          "id": "ee25ca2c-b434-4db4-b939-cba9fda85e0f",
+          "role": "candidate",
+          "text": "收到。我觉得你的表达很真诚，我们可以继续聊聊彼此的日常、关系期待，还有相处中最看重的边界感。",
+          "createdAt": "2026-06-26T11:10:09.493Z"
+        },
+        {
+          "id": "ae429502-7f62-4269-aa81-cb024ce62094",
+          "role": "user",
+          "text": "你提到喜欢徒步，最难忘的一次是在哪里？",
+          "createdAt": "2026-06-26T11:10:13.276Z"
+        },
+        {
+          "id": "8db17f0c-6294-44d7-bff3-616aafc937dd",
+          "role": "candidate",
+          "text": "我平时挺喜欢跑步和理财。如果你也感兴趣，我们可以从这个话题开始慢慢了解。",
+          "createdAt": "2026-06-26T11:10:13.876Z"
+        }
+      ]
+    },
+    {
+      "id": "527a6d57-6517-44e9-ba71-b5b684d67ba3",
+      "userId": "demo-user",
+      "candidateId": "chen-zhiwei",
+      "createdAt": "2026-06-20T13:25:15.911Z",
+      "updatedAt": "2026-06-20T13:25:16.291Z",
+      "messages": [
+        {
+          "id": "b923ec13-c9a5-4456-9380-1f5fd0129b78",
+          "role": "candidate",
+          "text": "你好，我是陈知微。看到我们在心理学、电影上挺有共同点，很高兴认识你。",
+          "createdAt": "2026-06-20T13:25:15.911Z"
+        },
+        {
+          "id": "6f54d748-85ff-41aa-8e20-bfd02e99ff90",
+          "role": "user",
+          "text": "我们可以先聊聊长期关系和见面节奏吗？",
+          "createdAt": "2026-06-20T13:25:16.290Z"
+        },
+        {
+          "id": "857da6ef-d63f-40e8-9a30-b7bb8599eeb7",
+          "role": "candidate",
+          "text": "可以呀，我更喜欢节奏轻松一点的安排。我们可以先选一个公共场所，聊聊家庭观念和彼此的生活节奏。",
+          "createdAt": "2026-06-20T13:25:16.890Z"
+        }
+      ]
+    },
+    {
+      "id": "34a0361a-350e-4e99-9fdf-8a3175eb79c0",
+      "userId": "demo-user",
+      "candidateId": "zhou-yuan",
+      "createdAt": "2026-06-20T14:30:20.334Z",
+      "updatedAt": "2026-06-20T18:17:18.469Z",
+      "messages": [
+        {
+          "id": "3b978386-c44a-433e-86d6-3f9284122abe",
+          "role": "candidate",
+          "text": "你好，我是周予安。看到我们在美术馆、咖啡上挺有共同点，很高兴认识你。",
+          "createdAt": "2026-06-20T14:30:20.334Z"
+        },
+        {
+          "id": "e8895765-c539-47d2-a7f2-3cc0a0229124",
+          "role": "user",
+          "text": "你好，我对你挺感兴趣的",
+          "createdAt": "2026-06-20T18:17:11.395Z"
+        },
+        {
+          "id": "d3b45b4e-d8e4-46a4-bfe3-5e6b5ee0db14",
+          "role": "candidate",
+          "text": "我平时挺喜欢美术馆和咖啡。如果你也感兴趣，我们可以从这个话题开始慢慢了解。",
+          "createdAt": "2026-06-20T18:17:11.997Z"
+        },
+        {
+          "id": "75e8cdb7-1cad-4c9d-9ce7-0af16686daf7",
+          "role": "user",
+          "text": "好的",
+          "createdAt": "2026-06-20T18:17:18.469Z"
+        },
+        {
+          "id": "d08b6d19-5c25-47d4-8748-ee32fc4ffce8",
+          "role": "candidate",
+          "text": "收到。我觉得你的表达很真诚，我们可以继续聊聊彼此的日常、关系期待，还有相处中最看重的边界感。",
+          "createdAt": "2026-06-20T18:17:19.069Z"
+        }
+      ]
+    },
+    {
+      "id": "348fe146-d201-46b2-84d5-91f527cb9611",
+      "userId": "demo-user",
+      "candidateId": "lin-yue",
+      "createdAt": "2026-06-26T11:05:37.471Z",
+      "updatedAt": "2026-06-26T18:21:25.251Z",
+      "messages": [
+        {
+          "id": "6b05ac26-b63c-4473-b1c0-5fdd23390cd2",
+          "role": "candidate",
+          "text": "你好，我是林悦。看到我们在书店、徒步上挺有共同点，很高兴认识你。",
+          "createdAt": "2026-06-26T11:05:37.471Z"
+        },
+        {
+          "id": "855b0288-f7bf-4621-bbc3-cdb7e2672785",
+          "role": "user",
+          "text": "看到你也喜欢手冲咖啡，最近在喝什么豆子？",
+          "createdAt": "2026-06-26T11:05:40.218Z"
+        },
+        {
+          "id": "f971f31e-678c-467c-9a8f-c067de090dcd",
+          "role": "candidate",
+          "text": "可以呀，我更喜欢节奏轻松一点的安排。我们可以先选一个公共场所，聊聊书店和彼此的生活节奏。",
+          "createdAt": "2026-06-26T11:05:40.819Z"
+        },
+        {
+          "id": "ecd5ce73-5c7b-4281-b523-c8118e09f7cf",
+          "role": "user",
+          "text": "你好",
+          "createdAt": "2026-06-26T11:06:28.959Z"
+        },
+        {
+          "id": "0ee5627f-5d9a-4ffb-8daf-d9c541709545",
+          "role": "candidate",
+          "text": "收到。我觉得你的表达很真诚，我们可以继续聊聊彼此的日常、关系期待，还有相处中最看重的边界感。",
+          "createdAt": "2026-06-26T11:06:29.559Z"
+        },
+        {
+          "id": "fc85ae78-93a1-44e4-953d-79c0d76a5615",
+          "role": "user",
+          "text": "哈哈",
+          "createdAt": "2026-06-26T11:06:33.325Z"
+        },
+        {
+          "id": "ca4f06c9-ffd6-4cdc-b52c-c3230dff064b",
+          "role": "candidate",
+          "text": "收到。我觉得你的表达很真诚，我们可以继续聊聊彼此的日常、关系期待，还有相处中最看重的边界感。",
+          "createdAt": "2026-06-26T11:06:33.925Z"
+        },
+        {
+          "id": "779602ff-8cae-41c4-aa80-3f56cc631aa8",
+          "role": "user",
+          "text": "周末想聊聊咖啡和徒步",
+          "createdAt": "2026-06-26T11:09:12.908Z"
+        },
+        {
+          "id": "8d467cb2-bcd9-4707-b9cf-e8a10d2536de",
+          "role": "candidate",
+          "text": "可以呀，我更喜欢节奏轻松一点的安排。我们可以先选一个公共场所，聊聊书店和彼此的生活节奏。",
+          "createdAt": "2026-06-26T11:09:13.508Z"
+        },
+        {
+          "id": "af694507-dd9f-4d84-8270-7b9a920f5b51",
+          "role": "user",
+          "text": "看到你也喜欢手冲咖啡，最近在喝什么豆子？",
+          "createdAt": "2026-06-26T18:21:25.250Z"
+        },
+        {
+          "id": "44654511-3391-48ec-9688-a7826bdcbaa9",
+          "role": "candidate",
+          "text": "可以呀，我更喜欢节奏轻松一点的安排。我们可以先选一个公共场所，聊聊书店和彼此的生活节奏。",
+          "createdAt": "2026-06-26T18:21:25.851Z"
+        }
+      ]
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": "FBMQV8WDRS65FB",
+      "userId": "demo-user",
+      "category": "使用问题",
+      "contact": "test@example.com",
+      "message": "测试客服反馈提交功能，确认后端可以生成工单编号。",
+      "status": "已提交",
+      "createdAt": "2026-06-26T18:09:10.072Z"
+    }
+  ]
+}

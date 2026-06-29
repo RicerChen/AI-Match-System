@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>缘聚 AI · 手机 App 原型</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <section class="phone-frame auth-screen" id="authScreen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <span>5G 100%</span>
+      </div>
+      <div class="auth-hero">
+        <div class="brand-mark">AI</div>
+        <p class="eyebrow">人格测评 · 缘分值 · 安全认证</p>
+        <h1>缘聚 AI</h1>
+        <p>为认真关系设计的智能婚恋 App</p>
+      </div>
+
+      <div class="auth-card">
+        <div class="auth-tabs" role="tablist" aria-label="登录注册">
+          <button class="auth-tab active" data-auth-mode="login" type="button">登录</button>
+          <button class="auth-tab" data-auth-mode="register" type="button">注册</button>
+        </div>
+        <form id="authForm" class="auth-form">
+          <label>
+            昵称
+            <input name="name" autocomplete="name" placeholder="首次注册时填写" />
+          </label>
+          <label>
+            手机号
+            <input name="phone" inputmode="tel" autocomplete="tel" value="138 0000 0000" required />
+          </label>
+          <div class="code-row">
+            <label>
+              验证码
+              <input name="code" inputmode="numeric" autocomplete="one-time-code" value="888888" required />
+            </label>
+            <button class="secondary-button" id="codeBtn" type="button">获取</button>
+          </div>
+          <button class="primary-button" type="submit" id="authSubmit">登录</button>
+        </form>
+        <p class="auth-hint">演示账号：138 0000 0000 / 888888</p>
+      </div>
+    </section>
+
+    <section class="phone-frame questionnaire-screen hidden" id="questionnaireScreen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <span>画像问卷</span>
+      </div>
+      <header class="questionnaire-header">
+        <p class="eyebrow">首次画像</p>
+        <h1>先了解你，再推荐合适的人</h1>
+        <div class="question-progress">
+          <span></span>
+        </div>
+      </header>
+      <form class="questionnaire-form" id="questionnaireForm">
+        <section class="question-block">
+          <div class="step-title">
+            <span>1</span>
+            <div>
+              <h2>实名资料</h2>
+              <p>仅用于后台画像与安全审核，推荐页默认脱敏展示。</p>
+            </div>
+          </div>
+          <label>
+            真实姓名
+            <input name="realName" placeholder="请输入身份证件上的姓名" required />
+          </label>
+          <div class="form-grid-2">
+            <label>
+              年龄
+              <input name="age" type="number" min="18" max="80" placeholder="28" required />
+            </label>
+            <label>
+              性别
+              <select name="gender" required>
+                <option value="">请选择</option>
+                <option>女</option>
+                <option>男</option>
+                <option>其他</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            职业
+            <input name="occupation" placeholder="例如 产品经理 / 医生 / 教师" required />
+          </label>
+        </section>
+
+        <section class="question-block">
+          <div class="step-title">
+            <span>2</span>
+            <div>
+              <h2>展示资料</h2>
+              <p>头像和生活照会帮助大家更真实地了解你。</p>
+            </div>
+          </div>
+          <label>
+            个性签名
+            <textarea name="signature" placeholder="用一句话描述你的生活状态或关系期待" required></textarea>
+          </label>
+          <div class="onboarding-upload">
+            <label class="avatar-upload">
+              <input id="onboardingAvatarInput" type="file" accept="image/*" />
+              <span id="onboardingAvatarPreview">上传头像</span>
+            </label>
+            <div>
+              <strong>个人头像</strong>
+              <p>必须上传 1 张清晰头像。</p>
+            </div>
+          </div>
+          <div class="life-photo-grid compact" id="onboardingLifePhotos">
+            <div class="photo-empty">请上传至少 1 张生活照</div>
+          </div>
+          <label class="photo-add">
+            <input id="onboardingLifePhotoInput" type="file" accept="image/*" multiple />
+            <span>添加生活照</span>
+          </label>
+        </section>
+
+        <section class="question-block">
+          <div class="step-title">
+            <span>3</span>
+            <div>
+              <h2>关系偏好</h2>
+              <p>用于筛选城市、年龄段和关系目标。</p>
+            </div>
+          </div>
+          <label>
+            所在城市
+            <input name="city" value="上海" required />
+          </label>
+          <label>
+            期望年龄范围
+            <input name="ageRange" value="28-36" required />
+          </label>
+          <label>
+            当前关系目标
+            <select name="goal">
+              <option>一年内结婚</option>
+              <option>稳定恋爱</option>
+              <option>先从朋友开始</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="question-block">
+          <div class="step-title">
+            <span>4</span>
+            <div>
+              <h2>性格价值观</h2>
+              <p>系统会据此生成画像标签和缘分权重。</p>
+            </div>
+          </div>
+          <div class="choice-grid">
+            <label><input name="energy" type="radio" value="安静稳定" checked /> 安静稳定</label>
+            <label><input name="energy" type="radio" value="外向主动" /> 外向主动</label>
+            <label><input name="energy" type="radio" value="理性规划" /> 理性规划</label>
+          </div>
+          <div class="choice-grid">
+            <label><input name="attachment" type="radio" value="安全型" checked /> 安全型</label>
+            <label><input name="attachment" type="radio" value="焦虑型" /> 焦虑型</label>
+            <label><input name="attachment" type="radio" value="回避型" /> 回避型</label>
+          </div>
+          <div class="choice-grid">
+            <label><input name="lifestyle" type="radio" value="规律作息" checked /> 规律作息</label>
+            <label><input name="lifestyle" type="radio" value="运动健康" /> 运动健康</label>
+            <label><input name="lifestyle" type="radio" value="慢节奏生活" /> 慢节奏生活</label>
+          </div>
+          <div class="choice-grid">
+            <label><input name="values" type="checkbox" value="情绪稳定" checked /> 情绪稳定</label>
+            <label><input name="values" type="checkbox" value="长期主义" checked /> 长期主义</label>
+            <label><input name="values" type="checkbox" value="家庭观念" /> 家庭观念</label>
+            <label><input name="values" type="checkbox" value="共同成长" /> 共同成长</label>
+            <label><input name="values" type="checkbox" value="财务透明" /> 财务透明</label>
+            <label><input name="values" type="checkbox" value="亲密边界" /> 亲密边界</label>
+          </div>
+        </section>
+
+        <button class="primary-button" type="submit">生成我的画像</button>
+      </form>
+    </section>
+
+    <div class="phone-frame app-shell hidden" id="appShell">
+      <header class="app-header">
+        <div class="status-bar">
+          <span>9:41</span>
+          <span>5G 100%</span>
+        </div>
+        <div class="app-top">
+          <div>
+            <p class="eyebrow">缘聚 AI</p>
+            <h1 id="userName">深度匹配</h1>
+          </div>
+          <div class="top-actions">
+            <button class="icon-button" id="refreshBtn" aria-label="刷新推荐" title="刷新推荐" type="button">刷</button>
+            <button class="icon-button" id="generateReportBtn" aria-label="生成缘分报告" title="生成缘分报告" type="button">报</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="app-screen active" id="screen-discover" data-screen="discover">
+          <section class="kpi-strip" aria-label="今日概览">
+            <article>
+              <span>缘分均分</span>
+              <strong id="avgScore">--</strong>
+            </article>
+            <article>
+              <span>今日精选</span>
+              <strong id="intentCount">--</strong>
+            </article>
+            <article>
+              <span>测评完成</span>
+              <strong id="assessmentProgress">--</strong>
+            </article>
+          </section>
+
+          <section class="panel" id="matches">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">AI 智能匹配</p>
+                <h2>今日推荐</h2>
+              </div>
+              <span class="status-pill" id="nextName">待推荐</span>
+            </div>
+            <div class="filters" role="group" aria-label="推荐筛选">
+              <button class="filter active" data-filter="all" type="button">全部</button>
+              <button class="filter" data-filter="high" type="button">高缘分</button>
+              <button class="filter" data-filter="nearby" type="button">同城</button>
+              <button class="filter" data-filter="serious" type="button">结婚</button>
+              <button class="filter" data-filter="verified" type="button">认证</button>
+            </div>
+            <div class="match-list" id="matchList"></div>
+          </section>
+
+          <section class="panel" id="insights">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">缘分报告</p>
+                <h2>兼容性分析</h2>
+              </div>
+              <select id="candidateSelect" aria-label="选择候选人"></select>
+            </div>
+            <canvas id="radarChart" width="360" height="260" aria-label="兼容性雷达图"></canvas>
+            <div class="candidate-photo-strip" id="candidatePhotos" aria-label="候选人生活照"></div>
+            <div class="analysis-card">
+              <span>AI 解读</span>
+              <p id="analysisText"></p>
+              <div class="breakdown-list" id="breakdownList"></div>
+              <div class="tag-row" id="insightTags"></div>
+            </div>
+          </section>
+        </section>
+
+        <section class="app-screen" id="screen-assessment" data-screen="assessment">
+          <section class="panel" id="assessment">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">AI 人格测评</p>
+                <h2>我的测评</h2>
+              </div>
+              <span class="status-pill" id="assessmentStatus">待加载</span>
+            </div>
+            <div class="assessment-summary">
+              <strong id="assessmentType">--</strong>
+              <span id="attachmentType">--</span>
+              <p id="assessmentReport"></p>
+            </div>
+            <div class="bar-list" id="bigFiveBars"></div>
+          </section>
+        </section>
+
+        <section class="app-screen" id="screen-chat" data-screen="chat">
+          <section class="panel" id="conversation">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">AI 破冰</p>
+                <h2>对话辅助</h2>
+              </div>
+            </div>
+            <div class="prompt-box" id="promptBox"></div>
+            <div class="date-guide" id="dateGuide"></div>
+            <div class="split-actions">
+              <button class="secondary-button" id="promptBtn" type="button">换话题</button>
+              <button class="secondary-button" id="dateGuideBtn" type="button">约会指南</button>
+            </div>
+          </section>
+
+          <section class="panel" id="chat">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">即时通讯</p>
+                <h2 id="chatTitle">选择对象开始聊天</h2>
+              </div>
+            </div>
+            <div class="conversation-list" id="conversationList" aria-label="历史对话"></div>
+            <div class="chat-window" id="chatMessages">
+              <div class="empty-chat">从推荐卡片发起连接后显示对话。</div>
+            </div>
+            <form class="chat-form" id="chatForm">
+              <input id="chatInput" name="message" placeholder="输入想和对方说的话" autocomplete="off" disabled />
+              <button class="primary-button" type="submit" id="chatSendBtn" disabled>发送</button>
+            </form>
+          </section>
+        </section>
+
+        <section class="app-screen" id="screen-safety" data-screen="safety">
+          <section class="panel" id="verification">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">安全认证</p>
+                <h2>认证中心</h2>
+              </div>
+            </div>
+            <div class="verification-list" id="verificationList"></div>
+          </section>
+
+          <section class="panel" id="safety">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">风险识别</p>
+                <h2>安全检测</h2>
+              </div>
+            </div>
+            <textarea id="riskInput" class="risk-input" placeholder="粘贴聊天内容检测借贷、转账、投资、PUA 或身份异常信号"></textarea>
+            <button class="secondary-button" id="riskBtn" type="button">开始检测</button>
+            <div class="risk-result" id="riskResult">等待检测</div>
+          </section>
+        </section>
+
+        <section class="app-screen" id="screen-profile" data-screen="profile">
+          <section class="panel" id="photos">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">照片资料</p>
+                <h2>头像与生活照</h2>
+              </div>
+              <span class="status-pill" id="photoStatus">未上传</span>
+            </div>
+            <div class="photo-profile">
+              <label class="avatar-upload">
+                <input id="avatarInput" type="file" accept="image/*" />
+                <span id="myAvatarPreview">上传头像</span>
+              </label>
+              <div>
+                <strong>个人头像</strong>
+                <p>头像会展示在资料页，用于实名后逐步高清解锁。</p>
+              </div>
+            </div>
+            <div class="life-photo-grid" id="myLifePhotos"></div>
+            <label class="photo-add">
+              <input id="lifePhotoInput" type="file" accept="image/*" multiple />
+              <span>添加生活照</span>
+            </label>
+          </section>
+
+          <section class="panel" id="profile">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">我的资料</p>
+                <h2>身份与匹配偏好</h2>
+              </div>
+              <span class="status-pill" id="membershipBadge">--</span>
+            </div>
+            <div class="completion-card">
+              <div>
+                <strong id="profileCompletionText">资料完整度 --</strong>
+                <span id="maskedRealName">实名待补充</span>
+              </div>
+              <div class="completion-bar"><i id="profileCompletionBar"></i></div>
+            </div>
+            <form class="profile-form" id="profileForm">
+              <label>
+                真实姓名
+                <input name="realName" />
+              </label>
+              <div class="form-grid-2">
+                <label>
+                  年龄
+                  <input name="age" type="number" min="18" max="80" />
+                </label>
+                <label>
+                  性别
+                  <select name="gender">
+                    <option>女</option>
+                    <option>男</option>
+                    <option>其他</option>
+                  </select>
+                </label>
+              </div>
+              <label>
+                职业
+                <input name="occupation" />
+              </label>
+              <label>
+                个性签名
+                <textarea name="signature"></textarea>
+              </label>
+              <label>
+                城市
+                <input name="city" />
+              </label>
+              <label>
+                年龄范围
+                <input name="ageRange" />
+              </label>
+              <label>
+                关系目标
+                <select name="goal">
+                  <option>一年内结婚</option>
+                  <option>稳定恋爱</option>
+                  <option>先从朋友开始</option>
+                </select>
+              </label>
+              <label>
+                价值观与偏好
+                <textarea name="priorities"></textarea>
+              </label>
+              <button class="primary-button" type="submit">更新画像</button>
+            </form>
+          </section>
+
+          <section class="panel" id="membership">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">会员体系</p>
+                <h2>权益方案</h2>
+              </div>
+            </div>
+            <div class="membership-grid" id="membershipGrid"></div>
+          </section>
+
+          <button class="logout-button" id="logoutBtn" type="button">退出登录</button>
+        </section>
+      </main>
+
+      <nav class="tabbar" aria-label="底部导航">
+        <button class="tab-item active" data-screen="discover" type="button">
+          <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.8 4.6c-1.9-1.8-4.9-1.7-6.8.2L12 6.8 10 4.8C8.1 2.9 5.1 2.8 3.2 4.6 1 6.7 1 10.1 3.1 12.2L12 21l8.9-8.8c2.1-2.1 2.1-5.5-.1-7.6Z"/></svg></span>
+          推荐
+        </button>
+        <button class="tab-item" data-screen="assessment" type="button">
+          <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+          测评
+        </button>
+        <button class="tab-item" data-screen="chat" type="button">
+          <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 13h5"/></svg></span>
+          对话
+        </button>
+        <button class="tab-item" data-screen="safety" type="button">
+          <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.8 8.4 7 10 4.2-1.6 7-5.6 7-10V6z"/><path d="m9 12 2 2 4-5"/></svg></span>
+          安全
+        </button>
+        <button class="tab-item" data-screen="profile" type="button">
+          <span class="tab-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/><path d="M4 21c1.2-4 4-6 8-6s6.8 2 8 6"/></svg></span>
+          我的
+        </button>
+      </nav>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
